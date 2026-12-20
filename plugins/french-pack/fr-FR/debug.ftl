@@ -1,0 +1,32 @@
+## Débogueur.
+
+debug-title = Débogage
+debug-call-stack = Pile d’appels
+debug-variables = Variables
+debug-output = Sortie
+debug-no-selection = Aucune configuration
+debug-starting = Démarrage…
+debug-running = En cours d’exécution
+debug-ending = Arrêt…
+debug-paused = En pause
+debug-paused-reason = En pause : { $reason }
+debug-more = Autres éléments non affichés
+debug-menu-file = { $kind } · fichier actuel
+debug-no-configuration = Rien à déboguer ici. Ajoutez une entrée à « debug » dans .winc/run.json ou ouvrez un fichier Python, Go, JavaScript ou TypeScript
+debug-confirm = Lancer le débogage de « { $name } » ?
+debug-confirm-detail = Cette configuration provient du fichier .winc/run.json du projet et exécute des programmes sur l’hôte du projet.
+debug-confirm-action = Lancer le débogage
+debug-build-tab = Compilation : { $name }
+debug-unknown-type = Type de débogueur inconnu « { $name } »
+debug-failed = Échec du débogage : { $error }
+debug-terminal-tab = Débogage : { $name }
+debug-exited = Le processus s’est terminé avec le code { $code }
+debug-install-hint = Pour installer l’adaptateur de débogage, exécutez : { $command }
+debug-copy-output = Copier la sortie
+debug-clear-output = Effacer la sortie
+debug-no-file = Ouvrez un fichier avant de lancer une configuration qui fait référence au fichier actuel
+debug-closed = L’adaptateur de débogage s’est arrêté de manière inattendue
+debug-output-terminal = La sortie du programme se trouve dans l’onglet de terminal « { $tab } »
+debug-empty-stack = Exécution non suspendue
+debug-empty-variables = Aucune variable à afficher
+debug-empty-output = Aucune sortie pour le moment

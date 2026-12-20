@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "tonybengue.french-pack",
+  "name": "French Language Pack",
+  "version": "1.0.0",
+  "winc": ">=0.3.978",
+  "contributes": {
+    "localizations": [
+      {
+        "id": "fr-FR",
+        "name": "Français (France)",
+        "path": "fr-FR"
+      }
+    ]
+  },
+  "license": "MIT",
+  "description": "French interface language pack for Winc."
+}
